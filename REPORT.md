@@ -1,6 +1,6 @@
 # Stale branches in OpenSpineConsortium/symphony-template
 
-Read 2027-01-01T13:37:38Z from GitHub's history: 460 merged pull requests, 5 closed without a merge.
+Read 2027-01-02T12:10:41Z from GitHub's history: 460 merged pull requests, 5 closed without a merge.
 
 | measure | value |
 |---|---|
